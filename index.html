@@ -1,0 +1,1176 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Premium Clinic Website Design & Doctor Lead Generation Demo</title>
+    
+    <!-- Primary SEO Meta Tags -->
+    <meta name="description" content="Get a premium, modern, fully responsive clinic website. Boost patient trust, secure online appointment bookings, and stand out on Google. View our healthcare web solutions.">
+    <meta name="keywords" content="Clinic Website Design, Doctor Website Development, Healthcare Website Design, Medical Website Development, Clinic Website Services, Doctor Online Presence, Healthcare Digital Marketing, Medical Practice Website, Doctor Appointment Website, Healthcare Web Solutions">
+    <meta name="author" content="MediFlow Solutions">
+    <meta name="robots" content="index, follow">
+
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://democlinic.mediflow.com/">
+    <meta property="og:title" content="Premium Clinic Website Design & Doctor Online Presence Demo">
+    <meta property="og:description" content="Empower your medical clinic with a premium digital patient experience. Explore our fully responsive website demo featuring real-time appointment booking.">
+    <meta property="og:image" content="assets/clinic_interior.jpg">
+
+    <!-- Twitter -->
+    <meta property="twitter:card" content="summary_large_image">
+    <meta property="twitter:url" content="https://democlinic.mediflow.com/">
+    <meta property="twitter:title" content="Premium Clinic Website Design & Doctor Online Presence Demo">
+    <meta property="twitter:description" content="Empower your medical clinic with a premium digital patient experience. Explore our fully responsive website demo featuring real-time appointment booking.">
+    <meta property="twitter:image" content="assets/clinic_interior.jpg">
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <!-- Stylesheet -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- JSON-LD Structured Data Schema -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "MedicalClinic",
+      "name": "Apex Healthcare & Wellness",
+      "alternateName": "Apex Clinic",
+      "description": "Apex Wellness Clinic provides premium healthcare solutions and consultation for families. Experience top-tier diagnostics, child care, and general medicine.",
+      "url": "https://democlinic.mediflow.com/",
+      "telephone": "+1-800-555-0199",
+      "email": "appointments@apexclinic.com",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "742 Medical Plaza, Suite 100",
+        "addressLocality": "Metropolis",
+        "addressRegion": "NY",
+        "postalCode": "10001",
+        "addressCountry": "US"
+      },
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": 40.7128,
+        "longitude": -74.0060
+      },
+      "openingHoursSpecification": [
+        {
+          "@type": "OpeningHoursSpecification",
+          "dayOfWeek": [
+            "Monday",
+            "Tuesday",
+            "Wednesday",
+            "Thursday",
+            "Friday"
+          ],
+          "opens": "08:00",
+          "closes": "20:00"
+        },
+        {
+          "@type": "OpeningHoursSpecification",
+          "dayOfWeek": "Saturday",
+          "opens": "09:00",
+          "closes": "17:00"
+        }
+      ],
+      "sameAs": [
+        "https://www.facebook.com/apexclinic",
+        "https://www.instagram.com/apexclinic",
+        "https://twitter.com/apexclinic"
+      ]
+    }
+    </script>
+
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Why should a clinic have a professional website?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "A professional website builds patient trust, enhances visibility on search engines like Google, handles 24/7 online appointments, and showcases your medical credentials and services automatically."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can patients book appointments online?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes, patients can submit their desired booking date, department, and contact information through a simple, responsive portal, reducing the administrative load on your front-desk staff."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Will the website work on mobile devices?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Absolutely. Over 65% of patients book medical services on their mobile phones. This website is fully optimized for screens of all sizes, from mobile phones to high-resolution desktop displays."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can it rank on Google?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Our templates are designed with semantic clean code, fast page load structures, and correct meta schema data. This forms the perfect foundation for SEO ranking to attract local patients."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How quickly can a clinic website be built?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "A custom clinic website modeled after this premium demo can typically be fully deployed, integrated, and launched live in under 7 to 10 business days."
+          }
+        }
+      ]
+    }
+    </script>
+</head>
+<body>
+
+    <!-- Splash Screen / Loader -->
+    <div id="loader" class="loader-container">
+        <div class="loader-spinner">
+            <svg viewBox="0 0 50 50">
+                <circle class="path" cx="25" cy="25" r="20" fill="none" stroke-width="5"></circle>
+            </svg>
+        </div>
+        <h2 class="loader-text">Loading Practice Demo...</h2>
+    </div>
+
+    <!-- 1. Top Notification Bar -->
+    <div class="notification-bar" id="top-bar">
+        <div class="container notification-content">
+            <div class="notification-badge">DEMO CONCEPT</div>
+            <p>Your clinic can have a stunning, high-converting professional website just like this one!</p>
+            <a href="#lead-generation" class="btn btn-secondary btn-sm">Get Your Website</a>
+        </div>
+    </div>
+
+    <!-- 2. Sticky Header & Navigation -->
+    <header class="main-header" id="header">
+        <div class="container header-container">
+            <a href="#" class="logo">
+                <div class="logo-icon">
+                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M22 12h-4l-3 9L9 3l-3 9H2"/></svg>
+                </div>
+                <span>Apex<span>Clinic</span></span>
+            </a>
+            
+            <nav class="nav-menu" id="nav-menu">
+                <ul>
+                    <li><a href="#home" class="nav-link active">Home</a></li>
+                    <li><a href="#about" class="nav-link">About</a></li>
+                    <li><a href="#services" class="nav-link">Services</a></li>
+                    <li><a href="#doctors" class="nav-link">Doctors</a></li>
+                    <li><a href="#features" class="nav-link">Features</a></li>
+                    <li><a href="#testimonials" class="nav-link">Testimonials</a></li>
+                    <li><a href="#faq" class="nav-link">FAQ</a></li>
+                    <li><a href="#contact" class="nav-link">Contact</a></li>
+                </ul>
+            </nav>
+
+            <div class="header-actions">
+                <!-- Theme Toggle Button -->
+                <button id="theme-toggle" class="theme-toggle-btn" aria-label="Toggle light/dark theme">
+                    <span class="light-icon">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2"/><path d="M12 20v2"/><path d="m4.93 4.93 1.41 1.41"/><path d="m17.66 17.66 1.41 1.41"/><path d="M2 12h2"/><path d="M20 12h2"/><path d="m6.34 17.66-1.41 1.41"/><path d="m19.07 4.93-1.41 1.41"/></svg>
+                    </span>
+                    <span class="dark-icon">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/></svg>
+                    </span>
+                </button>
+
+                <!-- Phone Call Button -->
+                <a href="tel:+18005550199" class="btn btn-icon-only phone-link" aria-label="Call clinic">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+                </a>
+
+                <!-- Booking Link -->
+                <a href="#booking" class="btn btn-primary d-none-mobile">Book Appointment</a>
+
+                <!-- Mobile Menu Button -->
+                <button class="hamburger-btn" id="mobile-menu-toggle" aria-label="Toggle menu">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Scroll Progress Indicator -->
+    <div id="scroll-progress"></div>
+
+    <!-- 3. Hero Section -->
+    <section class="hero-section" id="home">
+        <div class="hero-bg-accent"></div>
+        <div class="container hero-grid">
+            <div class="hero-content reveal">
+                <div class="sale-tag">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="m9.09 9 8.18 8.18"/><path d="M12 17h.01"/><path d="m15.82 9-8.18 8.18"/><path d="M12 7h.01"/></svg>
+                    <span>Attract More Patients Automatically</span>
+                </div>
+                <h1>Modern Healthcare <br><span class="text-gradient">Starts Online</span></h1>
+                <p class="hero-lead">This is a sample clinic website designed to help doctors attract more patients, improve trust, and grow their practice online with a frictionless medical experience.</p>
+                
+                <div class="hero-actions">
+                    <a href="#booking" class="btn btn-primary btn-lg">
+                        <span>Book Appointment</span>
+                        <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+                    </a>
+                    <a href="#lead-generation" class="btn btn-outline btn-lg">
+                        <span>Get Similar Website</span>
+                    </a>
+                </div>
+
+                <div class="hero-pitch-note">
+                    <span class="pulse-dot"></span>
+                    <p><strong>Doctor lead:</strong> A design like this enhances your professional credibility & converts passive visitors into booked appointments.</p>
+                </div>
+            </div>
+
+            <div class="hero-image-wrapper reveal">
+                <div class="hero-main-circle"></div>
+                <!-- Premium Images (Curated high-quality unsplash healthcare photo) -->
+                <img src="assets/hero_doctor.jpg" alt="Doctor smiling in a premium hospital clinic" class="hero-img main-doctor-img" loading="eager">
+                
+                <!-- Floating stats cards -->
+                <div class="floating-stat-card card-1">
+                    <div class="stat-icon icon-blue">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+                    </div>
+                    <div>
+                        <h4 class="counter" data-target="15000">0</h4>
+                        <p>Patients Served</p>
+                    </div>
+                </div>
+
+                <div class="floating-stat-card card-2">
+                    <div class="stat-icon icon-teal">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22c5.523 0 10-4.477 10-10S17.523 2 12 2 2 6.477 2 12s4.477 10 10 10z"/><path d="m9 12 2 2 4-4"/></svg>
+                    </div>
+                    <div>
+                        <h4 class="counter" data-target="20">0</h4>
+                        <p>Years Experience</p>
+                    </div>
+                </div>
+
+                <div class="floating-stat-card card-3">
+                    <div class="stat-icon icon-green">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                    </div>
+                    <div>
+                        <h4>4.9</h4>
+                        <p>Patient Rating</p>
+                    </div>
+                </div>
+
+                <div class="floating-stat-card card-4">
+                    <div class="stat-icon icon-orange">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4.8 2.3A10.4 10.4 0 0 0 2 10c0 5.5 4.5 10 10 10a10 10 0 0 0 10-10c0-2.8-1.1-5.4-2.8-7.3M12 6v6l4 2"/></svg>
+                    </div>
+                    <div>
+                        <h4 class="counter" data-target="10">0</h4>
+                        <p>Specialists</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 4. Why Every Clinic Needs a Website -->
+    <section class="section-padding bg-light" id="features">
+        <div class="container">
+            <div class="section-title text-center reveal">
+                <span class="subtitle">Digital Practice Transformation</span>
+                <h2>Why Every Modern Clinic Needs a Website</h2>
+                <p>Equipping your practice with a premium digital gateway unlocks patients, trust, and operations efficiency.</p>
+            </div>
+
+            <div class="grid-3 reveal">
+                <!-- Card 1 -->
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="#0f6cbd" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+                    </div>
+                    <h3>Increase Patient Trust</h3>
+                    <p>84% of modern patients evaluate doctors' websites before booking. A premium layout shows patients they are in safe hands.</p>
+                </div>
+                <!-- Card 2 -->
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="#0f6cbd" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+                    </div>
+                    <h3>Appear on Google</h3>
+                    <p>Rank highly in local medical searches ("doctor near me"). Drive high-intent patient bookings directly from search results.</p>
+                </div>
+                <!-- Card 3 -->
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="#0f6cbd" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="18" rx="2" ry="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
+                    </div>
+                    <h3>Online Appointment Booking</h3>
+                    <p>Allow patients to secure calendar spots online, 24/7. Reduce receptionist workload and phone line bottlenecks.</p>
+                </div>
+                <!-- Card 4 -->
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="#0f6cbd" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="2" width="14" height="20" rx="2" ry="2"/><line x1="12" y1="18" x2="12.01" y2="18"/></svg>
+                    </div>
+                    <h3>Mobile-Friendly Presence</h3>
+                    <p>Deliver pixel-perfect navigation across all devices. Responsive styling enables simple reading on iPhones, tablets, and computers.</p>
+                </div>
+                <!-- Card 5 -->
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="#0f6cbd" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
+                    </div>
+                    <h3>Showcase Treatments</h3>
+                    <p>Highlight specialist doctors, medical technology, insurance panels, packages, and health check-ups clearly.</p>
+                </div>
+                <!-- Card 6 -->
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="#0f6cbd" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+                    </div>
+                    <h3>Generate More Leads</h3>
+                    <p>Integrate newsletter signups, patient check-ins, medical advice forms, and WhatsApp chats to retain web traffic.</p>
+                </div>
+            </div>
+
+            <div class="section-footer-note text-center reveal">
+                <p>Your clinic can benefit from all of these advantages.</p>
+                <a href="#lead-generation" class="btn btn-secondary mt-3">Design My Website Now</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- 5. About Sample Clinic -->
+    <section class="section-padding" id="about">
+        <div class="container grid-2-equal align-center">
+            <div class="about-images reveal">
+                <div class="img-badge">State-of-the-Art Care</div>
+                <img src="assets/clinic_interior.jpg" alt="Apex Medical Clinic Facility" class="about-main-img shadow-lg">
+                <div class="about-secondary-img-wrapper">
+                    <img src="assets/medical_equipment.jpg" alt="Specialist Doctor using medical equipment" class="about-sub-img">
+                </div>
+            </div>
+
+            <div class="about-content reveal">
+                <span class="subtitle">About Our Clinic</span>
+                <h2>Pioneering Patient-First Medical Care</h2>
+                <p class="about-lead">Apex Clinic represents a premium standard in healthcare, delivering multidisciplinary clinical expertise with empathetic patient care.</p>
+                
+                <div class="vision-mission-tabs">
+                    <div class="tab-headers">
+                        <button class="tab-btn active" data-tab="mission">Our Mission</button>
+                        <button class="tab-btn" data-tab="vision">Our Vision</button>
+                        <button class="tab-btn" data-tab="approach">Approach</button>
+                    </div>
+                    <div class="tab-contents">
+                        <div class="tab-pane active" id="mission">
+                            <p>To provide accessible, high-quality medical services using state-of-the-art diagnostic technologies, keeping patient trust at the core of our operations.</p>
+                        </div>
+                        <div class="tab-pane" id="vision">
+                            <p>To build a connected wellness ecosystem that extends medical excellence beyond hospital walls through online patient empowerment and modern tools.</p>
+                        </div>
+                        <div class="tab-pane" id="approach">
+                            <p>Integrating modern medical insights with customized treatment programs, ensuring safe treatments, transparent charges, and seamless checkups.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="feature-bullets">
+                    <div class="bullet-item">
+                        <svg class="bullet-svg" xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+                        <span>Empathetic, fully certified physicians & nurses</span>
+                    </div>
+                    <div class="bullet-item">
+                        <svg class="bullet-svg" xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+                        <span>Advanced diagnostic labs & imaging equipment</span>
+                    </div>
+                </div>
+                
+                <div class="pitch-banner mt-4">
+                    <p>💡 <strong>Note to Doctors:</strong> Beautiful imagery, bulleted highlights, and interactive tab switches let patients easily read your clinic's strengths.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 6. Services Section -->
+    <section class="section-padding bg-light" id="services">
+        <div class="container">
+            <div class="section-title text-center reveal">
+                <span class="subtitle">Comprehensive Healthcare Solutions</span>
+                <h2>Our Medical Services</h2>
+                <p>We provide a wide array of specialized care options tailored to provide healthy outcomes at every life stage.</p>
+            </div>
+
+            <div class="grid-4 reveal">
+                <!-- Service 1 -->
+                <div class="service-card">
+                    <div class="service-icon-bg">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z"/></svg>
+                    </div>
+                    <h3>General Consultation</h3>
+                    <p>Routine medical physicals, acute illness diagnostics, checkups, and wellness advising.</p>
+                    <a href="#booking" class="service-link">Book Now <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a>
+                </div>
+                <!-- Service 2 -->
+                <div class="service-card">
+                    <div class="service-icon-bg">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9h18v10a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V9Z"/><path d="M3 9V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2v4"/><path d="M12 3v18"/></svg>
+                    </div>
+                    <h3>Family Medicine</h3>
+                    <p>Comprehensive ongoing medical support and healthcare plans for patients of all ages.</p>
+                    <a href="#booking" class="service-link">Book Now <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a>
+                </div>
+                <!-- Service 3 -->
+                <div class="service-card">
+                    <div class="service-icon-bg">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 14h16"/><path d="M4 18h16"/><path d="M12 6a3 3 0 1 1-6 0 3 3 0 0 1 6 0Z"/><path d="M18 6a3 3 0 1 1-6 0 3 3 0 0 1 6 0Z"/></svg>
+                    </div>
+                    <h3>Child Care</h3>
+                    <p>Immunizations, development screenings, pediatric diagnostics, and adolescent healthcare.</p>
+                    <a href="#booking" class="service-link">Book Now <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a>
+                </div>
+                <!-- Service 4 -->
+                <div class="service-card">
+                    <div class="service-icon-bg">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2a5 5 0 1 0 10 0 5 5 0 1 0-10 0Z"/><path d="M12 14v8"/><path d="m9 17 3-3 3 3"/></svg>
+                    </div>
+                    <h3>Women's Health</h3>
+                    <p>Gynecology checkups, prenatal care schedules, breast cancer screenings, and hormonal support.</p>
+                    <a href="#booking" class="service-link">Book Now <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a>
+                </div>
+                <!-- Service 5 -->
+                <div class="service-card">
+                    <div class="service-icon-bg">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22a10 10 0 1 0 0-20 10 10 0 0 0 0 20Z"/><path d="m8 11.5 3 3 5-5"/></svg>
+                    </div>
+                    <h3>Dermatology</h3>
+                    <p>Acne, eczema, skin cancer screenings, cosmetic mole checks, and medical skin therapies.</p>
+                    <a href="#booking" class="service-link">Book Now <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a>
+                </div>
+                <!-- Service 6 -->
+                <div class="service-card">
+                    <div class="service-icon-bg">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M12 8v8"/><path d="M8 12h8"/></svg>
+                    </div>
+                    <h3>Health Checkups</h3>
+                    <p>Annual executive health packages, lipid screens, glucose monitoring, and cardiovascular charts.</p>
+                    <a href="#booking" class="service-link">Book Now <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a>
+                </div>
+                <!-- Service 7 -->
+                <div class="service-card">
+                    <div class="service-icon-bg">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4.5 16.5c-1.5 1.26-2.5 3-2.5 4.5h20c0-1.5-1-3.24-2.5-4.5"/><path d="M12 12a4 4 0 1 0 0-8 4 4 0 0 0 0 8Z"/></svg>
+                    </div>
+                    <h3>Diagnostics</h3>
+                    <p>High-resolution ultrasound, digital X-rays, blood biochemistry panels, and clinical ECG tests.</p>
+                    <a href="#booking" class="service-link">Book Now <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a>
+                </div>
+                <!-- Service 8 -->
+                <div class="service-card">
+                    <div class="service-icon-bg">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m18 22 4-4-4-4"/><path d="M22 18H13a4 4 0 0 1-4-4V4"/></svg>
+                    </div>
+                    <h3>Vaccinations</h3>
+                    <p>Annual flu shots, pediatric schedules, travel medicine immunizations, and corporate campaigns.</p>
+                    <a href="#booking" class="service-link">Book Now <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 7. Meet Our Doctors -->
+    <section class="section-padding" id="doctors">
+        <div class="container">
+            <div class="section-title text-center reveal">
+                <span class="subtitle">Certified Medical Experts</span>
+                <h2>Meet Our Specialists</h2>
+                <p>Consult with board-certified physicians dedicated to bringing you the best healthcare plans.</p>
+            </div>
+
+            <div class="grid-3 reveal">
+                <!-- Doctor 1 -->
+                <div class="doctor-card">
+                    <div class="doctor-img-container">
+                        <img src="assets/doctor_adrian.jpg" alt="Dr. Adrian Vance - Cardiology specialist" loading="lazy">
+                        <div class="doctor-socials">
+                            <a href="#" aria-label="LinkedIn profile"><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg></a>
+                            <a href="#" aria-label="ResearchGate profile"><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/></svg></a>
+                        </div>
+                    </div>
+                    <div class="doctor-details">
+                        <span class="doctor-specialty">Cardiology Specialist</span>
+                        <h3>Dr. Adrian Vance</h3>
+                        <p class="doctor-edu">MD, FACC - Harvard Medical School</p>
+                        <div class="doctor-exp">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
+                            <span>14+ Years Experience</span>
+                        </div>
+                        <a href="#booking" class="btn btn-outline btn-full mt-3">Book Appointment</a>
+                    </div>
+                </div>
+
+                <!-- Doctor 2 -->
+                <div class="doctor-card">
+                    <div class="doctor-img-container">
+                        <img src="assets/doctor_sarah.jpg" alt="Dr. Sarah Jenkins - Pediatric specialist" loading="lazy">
+                        <div class="doctor-socials">
+                            <a href="#" aria-label="LinkedIn profile"><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg></a>
+                            <a href="#" aria-label="ResearchGate profile"><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/></svg></a>
+                        </div>
+                    </div>
+                    <div class="doctor-details">
+                        <span class="doctor-specialty">Pediatrics Specialist</span>
+                        <h3>Dr. Sarah Jenkins</h3>
+                        <p class="doctor-edu">MD, FAAP - Johns Hopkins University</p>
+                        <div class="doctor-exp">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
+                            <span>9+ Years Experience</span>
+                        </div>
+                        <a href="#booking" class="btn btn-outline btn-full mt-3">Book Appointment</a>
+                    </div>
+                </div>
+
+                <!-- Doctor 3 -->
+                <div class="doctor-card">
+                    <div class="doctor-img-container">
+                        <img src="assets/doctor_emily.jpg" alt="Dr. Emily Ross - Dermatology specialist" loading="lazy">
+                        <div class="doctor-socials">
+                            <a href="#" aria-label="LinkedIn profile"><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg></a>
+                            <a href="#" aria-label="ResearchGate profile"><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/></svg></a>
+                        </div>
+                    </div>
+                    <div class="doctor-details">
+                        <span class="doctor-specialty">Dermatology Specialist</span>
+                        <h3>Dr. Emily Ross</h3>
+                        <p class="doctor-edu">MD, DABD - Stanford Medical School</p>
+                        <div class="doctor-exp">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
+                            <span>12+ Years Experience</span>
+                        </div>
+                        <a href="#booking" class="btn btn-outline btn-full mt-3">Book Appointment</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 8. Online Appointment Booking Demo -->
+    <section class="section-padding bg-light scroll-margin" id="booking">
+        <div class="container grid-2 align-center">
+            <div class="booking-pitch reveal">
+                <span class="subtitle">Online Booking Experience</span>
+                <h2>Interactive Patient Appointment Booking</h2>
+                <p>Patients love convenience. This demo module demonstrates how simple it is for a patient to secure a slot in your clinic calendar without playing phone tag.</p>
+                
+                <div class="booking-benefits-list">
+                    <div class="benefit-item">
+                        <div class="b-icon">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
+                        </div>
+                        <div>
+                            <h4>Instant SMS & Email Reminders</h4>
+                            <p>Reduces patient no-shows by up to 40% automatically.</p>
+                        </div>
+                    </div>
+                    <div class="benefit-item">
+                        <div class="b-icon">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
+                        </div>
+                        <div>
+                            <h4>Smart Calendar Integrations</h4>
+                            <p>Direct sync into Google Calendar, Outlook, or Clinic EMR.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="custom-card doctor-hint-card mt-4">
+                    <div class="hint-header">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#0f6cbd" stroke-width="2"><circle cx="12" cy="12" r="10"/><line x1="12" y1="16" x2="12" y2="12"/><line x1="12" y1="8" x2="12.01" y2="8"/></svg>
+                        <strong>How it helps clinic owners:</strong>
+                    </div>
+                    <p>Providing a straightforward booking interface directly addresses patient booking friction. This form represents what we will implement and hook up to your email or reception dashboard.</p>
+                </div>
+            </div>
+
+            <!-- Booking Form -->
+            <div class="booking-form-wrapper reveal">
+                <form id="appointment-form" class="booking-form" novalidate>
+                    <h3>Book an Appointment</h3>
+                    <p class="form-subtext">Fill in the fields below to test the booking module.</p>
+                    
+                    <div class="form-group">
+                        <label for="booking-name">Patient Full Name *</label>
+                        <input type="text" id="booking-name" placeholder="John Doe" required>
+                        <span class="error-msg">Please enter your name</span>
+                    </div>
+
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="booking-phone">Mobile Number *</label>
+                            <input type="tel" id="booking-phone" placeholder="(555) 000-0000" required>
+                            <span class="error-msg">Valid mobile number required</span>
+                        </div>
+                        <div class="form-group">
+                            <label for="booking-email">Email Address *</label>
+                            <input type="email" id="booking-email" placeholder="john@example.com" required>
+                            <span class="error-msg">Valid email required</span>
+                        </div>
+                    </div>
+
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="booking-dept">Department *</label>
+                            <select id="booking-dept" required>
+                                <option value="" disabled selected>Select Department</option>
+                                <option value="general">General Medicine</option>
+                                <option value="pediatrics">Pediatrics (Child Care)</option>
+                                <option value="cardiology">Cardiology</option>
+                                <option value="dermatology">Dermatology</option>
+                                <option value="gynecology">Gynecology</option>
+                            </select>
+                            <span class="error-msg">Please pick a department</span>
+                        </div>
+                        <div class="form-group">
+                            <label for="booking-date">Preferred Date *</label>
+                            <input type="date" id="booking-date" required>
+                            <span class="error-msg">Please select a date</span>
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="booking-message">Message or Special Instructions</label>
+                        <textarea id="booking-message" rows="3" placeholder="Briefly describe symptoms or questions..."></textarea>
+                    </div>
+
+                    <button type="submit" class="btn btn-primary btn-full btn-lg">
+                        <span>Submit Booking Request</span>
+                    </button>
+                    
+                    <p class="form-notice text-center mt-3">Your clinic can offer online appointment booking like this.</p>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Success Modal Popup -->
+    <div id="success-modal" class="modal-overlay">
+        <div class="modal-content">
+            <div class="modal-close-icon" id="modal-close-btn">&times;</div>
+            <div class="success-icon-wrapper">
+                <svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="#22c55e" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
+            </div>
+            <h2>Booking Request Received!</h2>
+            <p>This is a functional demo simulation. In production, this form triggers automated SMS alerts to the patient and immediately queues the details in the clinic administration desk.</p>
+            <div class="demo-data-display" id="modal-data-box"></div>
+            <button id="modal-confirm-btn" class="btn btn-primary mt-3">Awesome, Close Demo</button>
+        </div>
+    </div>
+
+    <!-- 9. Website Benefits for Doctors (Comparison Section) -->
+    <section class="section-padding">
+        <div class="container">
+            <div class="section-title text-center reveal">
+                <span class="subtitle">Practice Growth Metrics</span>
+                <h2>How a Premium Website Evolves Your Practice</h2>
+                <p>Compare the administrative and growth limits of standard offline setups with a connected clinic website.</p>
+            </div>
+
+            <div class="grid-2 reveal">
+                <!-- Without Website -->
+                <div class="comparison-card limit-card">
+                    <div class="card-badge badge-red">Offline Operations</div>
+                    <h3>Without a Premium Website</h3>
+                    <ul>
+                        <li>
+                            <svg class="icon-cross" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+                            <span><strong>Hard to find online:</strong> Patients looking for local doctors on Google maps won't see your clinic.</span>
+                        </li>
+                        <li>
+                            <svg class="icon-cross" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+                            <span><strong>Missed patient inquiries:</strong> Phones left unanswered during non-operating hours or weekends lose leads.</span>
+                        </li>
+                        <li>
+                            <svg class="icon-cross" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+                            <span><strong>Limited local visibility:</strong> Marketing relies solely on passing foot traffic and word-of-mouth.</span>
+                        </li>
+                        <li>
+                            <svg class="icon-cross" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+                            <span><strong>Manual appointment process:</strong> Front-desk staff wastes valuable time coordinating slots manually over call lines.</span>
+                        </li>
+                    </ul>
+                </div>
+
+                <!-- With Website -->
+                <div class="comparison-card success-card">
+                    <div class="card-badge badge-green">Modern Digital Practice</div>
+                    <h3>With a Premium Website</h3>
+                    <ul>
+                        <li>
+                            <svg class="icon-tick" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
+                            <span><strong>Strong professional branding:</strong> Highlights credentials, specialties, and modern labs to build authority.</span>
+                        </li>
+                        <li>
+                            <svg class="icon-tick" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
+                            <span><strong>Better Google visibility:</strong> Search indexing drives local medical seekers directly to your services.</span>
+                        </li>
+                        <li>
+                            <svg class="icon-tick" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
+                            <span><strong>24/7 online bookings:</strong> Patients reserve calendar slots securely on mobile or desktop at any hour.</span>
+                        </li>
+                        <li>
+                            <svg class="icon-tick" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
+                            <span><strong>More patient inquiries:</strong> Lead captures, consultation chats, and service layouts increase booking volumes.</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 10. Patient Testimonials -->
+    <section class="section-padding bg-light" id="testimonials">
+        <div class="container">
+            <div class="section-title text-center reveal">
+                <span class="subtitle">Patient Experiences</span>
+                <h2>What Our Patients Say</h2>
+                <p>Read authentic testimonials from patients highlighting our premium clinical standards and outcomes.</p>
+            </div>
+
+            <!-- Testimonial Slider Wrapper -->
+            <div class="slider-outer reveal">
+                <div class="testimonial-slider" id="testimonial-slider">
+                    <!-- Slide 1 -->
+                    <div class="testimonial-slide">
+                        <div class="quote-icon">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 24 24" fill="currentColor"><path d="M11.189 2v5.4H7.482c.566 3.75 3.106 6.312 3.707 9.512C11.666 19.462 9.27 22 6.55 22 4.09 22 2 19.537 2 16.512 2 11.238 6.038 5.4 11.189 2zm10.811 0v5.4h-3.707c.566 3.75 3.106 6.312 3.707 9.512.477 2.55-1.92 5.088-4.639 5.088-2.461 0-4.551-2.463-4.551-5.488C12.31 11.238 16.348 5.4 21.5 2z"/></svg>
+                        </div>
+                        <p class="testimonial-text">"The booking module made securing an appointment for my daughter so simple. The clinic is high-tech, clean, and Dr. Sarah was extremely patient with our questions."</p>
+                        <div class="testimonial-user">
+                            <img src="assets/patient_eleanor.jpg" alt="Patient Eleanor Vance" class="testimonial-avatar">
+                            <div>
+                                <h4>Eleanor Vance</h4>
+                                <div class="rating-stars">★★★★★</div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Slide 2 -->
+                    <div class="testimonial-slide">
+                        <div class="quote-icon">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 24 24" fill="currentColor"><path d="M11.189 2v5.4H7.482c.566 3.75 3.106 6.312 3.707 9.512C11.666 19.462 9.27 22 6.55 22 4.09 22 2 19.537 2 16.512 2 11.238 6.038 5.4 11.189 2zm10.811 0v5.4h-3.707c.566 3.75 3.106 6.312 3.707 9.512.477 2.55-1.92 5.088-4.639 5.088-2.461 0-4.551-2.463-4.551-5.488C12.31 11.238 16.348 5.4 21.5 2z"/></svg>
+                        </div>
+                        <p class="testimonial-text">"Dr. Adrian's medical cardiology insights saved me from major complications. The online dashboard lets me view my diagnostics and report charts instantly."</p>
+                        <div class="testimonial-user">
+                            <img src="assets/patient_marcus.jpg" alt="Patient Marcus Thorne" class="testimonial-avatar">
+                            <div>
+                                <h4>Marcus Thorne</h4>
+                                <div class="rating-stars">★★★★★</div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Slide 3 -->
+                    <div class="testimonial-slide">
+                        <div class="quote-icon">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 24 24" fill="currentColor"><path d="M11.189 2v5.4H7.482c.566 3.75 3.106 6.312 3.707 9.512C11.666 19.462 9.27 22 6.55 22 4.09 22 2 19.537 2 16.512 2 11.238 6.038 5.4 11.189 2zm10.811 0v5.4h-3.707c.566 3.75 3.106 6.312 3.707 9.512.477 2.55-1.92 5.088-4.639 5.088-2.461 0-4.551-2.463-4.551-5.488C12.31 11.238 16.348 5.4 21.5 2z"/></svg>
+                        </div>
+                        <p class="testimonial-text">"I highly recommend the dermatology team. They treated my eczema with remarkable care. Having their working hours and navigation mapping online was a huge help."</p>
+                        <div class="testimonial-user">
+                            <img src="assets/patient_clara.jpg" alt="Patient Clara Oswald" class="testimonial-avatar">
+                            <div>
+                                <h4>Clara Oswald</h4>
+                                <div class="rating-stars">★★★★★</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Dots navigation -->
+                <div class="slider-dots" id="slider-dots"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 11. Clinic Gallery -->
+    <section class="section-padding">
+        <div class="container">
+            <div class="section-title text-center reveal">
+                <span class="subtitle">Tour Our Facility</span>
+                <h2>Gallery & Infrastructure</h2>
+                <p>Take a look at our clinical rooms, state-of-the-art medical equipment, and reception lobbies.</p>
+            </div>
+
+            <!-- Gallery Grid -->
+            <div class="gallery-grid reveal">
+                <!-- Item 1 -->
+                <div class="gallery-item" data-src="assets/clinic_interior.jpg" data-caption="Modern Clinic Reception and Waiting Area">
+                    <img src="assets/clinic_interior.jpg" alt="Clinic reception desk" loading="lazy">
+                    <div class="gallery-overlay">
+                        <div class="gallery-icon">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg>
+                        </div>
+                        <h4>Reception Lobby</h4>
+                    </div>
+                </div>
+                <!-- Item 2 -->
+                <div class="gallery-item" data-src="assets/consultation_room.jpg" data-caption="Pediatric and Consultation Checkup Rooms">
+                    <img src="assets/consultation_room.jpg" alt="Consultation examination bed" loading="lazy">
+                    <div class="gallery-overlay">
+                        <div class="gallery-icon">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg>
+                        </div>
+                        <h4>Consultation Room</h4>
+                    </div>
+                </div>
+                <!-- Item 3 -->
+                <div class="gallery-item" data-src="assets/medical_equipment.jpg" data-caption="Specialist Advanced Medical Diagnostic Equipment">
+                    <img src="assets/medical_equipment.jpg" alt="Diagnostic scanner device" loading="lazy">
+                    <div class="gallery-overlay">
+                        <div class="gallery-icon">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg>
+                        </div>
+                        <h4>Medical Equipment</h4>
+                    </div>
+                </div>
+                <!-- Item 4 -->
+                <div class="gallery-item" data-src="assets/doctors_team.jpg" data-caption="Collaborative Doctor Panel Reviewing Case Files">
+                    <img src="assets/doctors_team.jpg" alt="Doctors collaborating in room" loading="lazy">
+                    <div class="gallery-overlay">
+                        <div class="gallery-icon">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg>
+                        </div>
+                        <h4>Our Specialists</h4>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="pitch-banner mt-4 text-center reveal">
+                <p>💡 <strong>Demo pitch:</strong> Clicking these images opens a custom fullscreen Lightbox modal so patients can explore your clinic's premium environment.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Custom Lightbox Modal -->
+    <div id="lightbox" class="lightbox-overlay" aria-hidden="true" role="dialog">
+        <button class="lightbox-close" id="lightbox-close" aria-label="Close Lightbox">&times;</button>
+        <button class="lightbox-nav lightbox-prev" id="lightbox-prev" aria-label="Previous Image">&#10094;</button>
+        <div class="lightbox-content-wrapper">
+            <img id="lightbox-img" src="" alt="Fullscreen view of clinic facility">
+            <p id="lightbox-caption" class="lightbox-caption"></p>
+        </div>
+        <button class="lightbox-nav lightbox-next" id="lightbox-next" aria-label="Next Image">&#10095;</button>
+    </div>
+
+    <!-- 12. FAQ Section -->
+    <section class="section-padding bg-light" id="faq">
+        <div class="container grid-2 align-center">
+            <div class="faq-intro reveal">
+                <span class="subtitle">Common Inquiries</span>
+                <h2>Frequently Asked Questions</h2>
+                <p>Find answers to the most common questions regarding clinical websites, patient setups, and digital transformations.</p>
+                
+                <div class="pitch-banner mt-3">
+                    <p>✨ <strong>Doctor Lead Gen Tip:</strong> FAQ sections satisfy patient inquiries pre-visit and reduce front-desk telephone strain. They are also highly prioritized by Google's organic schema search snippets.</p>
+                </div>
+            </div>
+
+            <!-- FAQ Accordion -->
+            <div class="faq-accordion reveal">
+                <!-- FAQ 1 -->
+                <div class="faq-item">
+                    <button class="faq-trigger" aria-expanded="false">
+                        <span>Why should a clinic have a professional website?</span>
+                        <span class="faq-arrow"><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="6 9 12 15 18 9"/></svg></span>
+                    </button>
+                    <div class="faq-content">
+                        <div class="faq-inner">
+                            <p>A professional website builds patient trust, enhances visibility on search engines like Google, handles 24/7 online appointments, and showcases your medical credentials and services automatically.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- FAQ 2 -->
+                <div class="faq-item">
+                    <button class="faq-trigger" aria-expanded="false">
+                        <span>Can patients book appointments online?</span>
+                        <span class="faq-arrow"><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="6 9 12 15 18 9"/></svg></span>
+                    </button>
+                    <div class="faq-content">
+                        <div class="faq-inner">
+                            <p>Yes, patients can submit their desired booking date, department, and contact information through a simple, responsive portal, reducing the administrative load on your front-desk staff.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- FAQ 3 -->
+                <div class="faq-item">
+                    <button class="faq-trigger" aria-expanded="false">
+                        <span>Will the website work on mobile devices?</span>
+                        <span class="faq-arrow"><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="6 9 12 15 18 9"/></svg></span>
+                    </button>
+                    <div class="faq-content">
+                        <div class="faq-inner">
+                            <p>Absolutely. Over 65% of patients book medical services on their mobile phones. This website is fully optimized for screens of all sizes, from mobile phones to high-resolution desktop displays.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- FAQ 4 -->
+                <div class="faq-item">
+                    <button class="faq-trigger" aria-expanded="false">
+                        <span>Can it rank on Google?</span>
+                        <span class="faq-arrow"><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="6 9 12 15 18 9"/></svg></span>
+                    </button>
+                    <div class="faq-content">
+                        <div class="faq-inner">
+                            <p>Yes. Our templates are designed with semantic clean code, fast page load structures, and correct meta schema data. This forms the perfect foundation for SEO ranking to attract local patients.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- FAQ 5 -->
+                <div class="faq-item">
+                    <button class="faq-trigger" aria-expanded="false">
+                        <span>How quickly can a clinic website be built?</span>
+                        <span class="faq-arrow"><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="6 9 12 15 18 9"/></svg></span>
+                    </button>
+                    <div class="faq-content">
+                        <div class="faq-inner">
+                            <p>A custom clinic website modeled after this premium demo can typically be fully deployed, integrated, and launched live in under 7 to 10 business days.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 13. Lead Generation Section (Crucial For Conversion) -->
+    <section class="section-padding lead-banner-section scroll-margin" id="lead-generation">
+        <div class="lead-bg-blobs">
+            <div class="blob-1"></div>
+            <div class="blob-2"></div>
+        </div>
+        <div class="container text-center lead-container reveal">
+            <div class="lead-badge">EXCLUSIVE PRACTICE PROMOTION</div>
+            <h2>Want a Website Like This For Your Clinic?</h2>
+            <p class="lead-text">We build modern, premium, high-converting digital spaces that build instant patient trust, capture local Google SEO ranking, and automate appointment bookings.</p>
+            
+            <div class="lead-buttons">
+                <a href="#contact" class="btn btn-secondary btn-lg">Request Custom Demo</a>
+                <a href="tel:+18005550199" class="btn btn-outline btn-lg text-white-border">Get Free Consultation</a>
+            </div>
+
+            <!-- Bullet benefits for doctors -->
+            <div class="doctor-perks-row">
+                <div class="perk-pill">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12"/></svg>
+                    <span>100% Mobile Responsive</span>
+                </div>
+                <div class="perk-pill">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12"/></svg>
+                    <span>Google SEO Pre-Optimized</span>
+                </div>
+                <div class="perk-pill">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12"/></svg>
+                    <span>Online Appointments Engine</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 14. Contact Section -->
+    <section class="section-padding scroll-margin" id="contact">
+        <div class="container">
+            <div class="section-title text-center reveal">
+                <span class="subtitle">Get In Touch</span>
+                <h2>Contact Our Team / Request a Demo</h2>
+                <p>Have questions? Reach out directly to discuss your clinic's digital goals or schedule a medical demo.</p>
+            </div>
+
+            <div class="grid-2 reveal">
+                <!-- Info cards & Maps -->
+                <div class="contact-info-panel">
+                    <div class="contact-details-grid">
+                        <!-- Item 1 -->
+                        <div class="contact-info-item">
+                            <div class="contact-item-icon">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+                            </div>
+                            <div>
+                                <h4>Call Our Office</h4>
+                                <p><a href="tel:+18005550199">+1 (800) 555-0199</a></p>
+                            </div>
+                        </div>
+                        <!-- Item 2 -->
+                        <div class="contact-info-item">
+                            <div class="contact-item-icon">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+                            </div>
+                            <div>
+                                <h4>Email Enquiries</h4>
+                                <p><a href="mailto:info@democlinic.com">info@democlinic.com</a></p>
+                            </div>
+                        </div>
+                        <!-- Item 3 -->
+                        <div class="contact-info-item">
+                            <div class="contact-item-icon">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2a8 8 0 0 0-8 8c0 5.25 8 12 8 12s8-6.75 8-12a8 8 0 0 0-8-8z"/><circle cx="12" cy="10" r="3"/></svg>
+                            </div>
+                            <div>
+                                <h4>Clinic Location</h4>
+                                <p>742 Medical Plaza, Suite 100, Metropolis, NY 10001</p>
+                            </div>
+                        </div>
+                        <!-- Item 4 -->
+                        <div class="contact-info-item">
+                            <div class="contact-item-icon">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="18" rx="2" ry="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
+                            </div>
+                            <div>
+                                <h4>Practice Hours</h4>
+                                <p>Mon - Fri: 8:00 AM - 8:00 PM<br>Sat: 9:00 AM - 5:00 PM (Sunday Closed)</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Map Placeholder -->
+                    <div class="map-wrapper mt-4">
+                        <div class="map-placeholder-bg">
+                            <svg class="map-svg-icon" xmlns="http://www.w3.org/2000/svg" width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="#0f6cbd" stroke-width="1.5"><polygon points="3 6 9 3 15 6 21 3 21 18 15 21 9 18 3 21"/><line x1="9" y1="3" x2="9" y2="18"/><line x1="15" y1="6" x2="15" y2="21"/></svg>
+                            <p><strong>Interactive Google Map Integration</strong></p>
+                            <p class="map-sub">We will embed your exact clinic location map here for direct patient GPS directions.</p>
+                            <a href="https://maps.google.com" target="_blank" rel="noopener" class="btn btn-xs btn-outline mt-2">Open Demo Location</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Contact Form -->
+                <div class="contact-form-wrapper">
+                    <form id="contact-form" class="booking-form" novalidate>
+                        <h3>Send Us a Message</h3>
+                        <p class="form-subtext">Are you a doctor? Submit this form to test our contact module.</p>
+                        
+                        <div class="form-group">
+                            <label for="contact-name">Your Name *</label>
+                            <input type="text" id="contact-name" placeholder="Dr. Jane Smith" required>
+                            <span class="error-msg">Please enter your name</span>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="contact-email">Email Address *</label>
+                            <input type="email" id="contact-email" placeholder="doctor@practice.com" required>
+                            <span class="error-msg">Valid email required</span>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="contact-subject">I am interested in... *</label>
+                            <select id="contact-subject" required>
+                                <option value="" disabled selected>Select Option</option>
+                                <option value="website">Getting a website for my clinic</option>
+                                <option value="marketing">SEO & local Google ranking services</option>
+                                <option value="booking-sys">Appointment booking system demo</option>
+                                <option value="support">General question / partnership</option>
+                            </select>
+                            <span class="error-msg">Please pick an option</span>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="contact-message">Message *</label>
+                            <textarea id="contact-message" rows="4" placeholder="How can we help your medical practice today?" required></textarea>
+                            <span class="error-msg">Message content is required</span>
+                        </div>
+
+                        <button type="submit" class="btn btn-primary btn-full btn-lg">
+                            <span>Send Message</span>
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 15. Footer -->
+    <footer class="main-footer">
+        <div class="container footer-grid">
+            <!-- Brand -->
+            <div class="footer-brand">
+                <a href="#" class="logo footer-logo">
+                    <div class="logo-icon">
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M22 12h-4l-3 9L9 3l-3 9H2"/></svg>
+                    </div>
+                    <span>Apex<span>Clinic</span></span>
+                </a>
+                <p class="footer-desc">A premium clinic theme designed to elevate the online presence of healthcare professionals, dentists, dermatologists, and specialists.</p>
+                <div class="social-links">
+                    <a href="#" aria-label="Facebook"><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg></a>
+                    <a href="#" aria-label="Twitter"><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M23 3a10.9 10.9 0 0 1-3.14 1.53 4.48 4.48 0 0 0-7.86 3v1A10.66 10.66 0 0 1 3 4s-4 9 5 13a11.64 11.64 0 0 1-7 2c9 5 20 0 20-11.5a4.5 4.5 0 0 0-.08-.83A7.72 7.72 0 0 0 23 3z"/></svg></a>
+                    <a href="#" aria-label="Instagram"><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg></a>
+                    <a href="#" aria-label="LinkedIn"><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg></a>
+                </div>
+            </div>
+
+            <!-- Services -->
+            <div class="footer-links">
+                <h3>Our Treatments</h3>
+                <ul>
+                    <li><a href="#services">General Medicine</a></li>
+                    <li><a href="#services">Pediatrics Care</a></li>
+                    <li><a href="#services">Heart Consultation</a></li>
+                    <li><a href="#services">Skin Care & Mole Checks</a></li>
+                    <li><a href="#services">Diagnostics & Scans</a></li>
+                </ul>
+            </div>
+
+            <!-- Quick Links -->
+            <div class="footer-links">
+                <h3>Quick Navigation</h3>
+                <ul>
+                    <li><a href="#home">Home Dashboard</a></li>
+                    <li><a href="#about">About Our Practice</a></li>
+                    <li><a href="#doctors">Specialists Panel</a></li>
+                    <li><a href="#features">Practice Features</a></li>
+                    <li><a href="#faq">FAQ Section</a></li>
+                </ul>
+            </div>
+
+            <!-- Contact Details -->
+            <div class="footer-contact">
+                <h3>Contact Info</h3>
+                <p><strong>Phone:</strong> <a href="tel:+18005550199">+1 (800) 555-0199</a></p>
+                <p><strong>Email:</strong> <a href="mailto:info@democlinic.com">info@democlinic.com</a></p>
+                <p><strong>Address:</strong> 742 Medical Plaza, Suite 100, Metropolis, NY 10001</p>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <div class="container footer-bottom-flex">
+                <p>&copy; 2026 Apex Clinic. All Rights Reserved. Sample Clinic Demo Site.</p>
+                <a href="#lead-generation" class="footer-cta-link">Get Your Clinic Website Today &rarr;</a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Back To Top Button -->
+    <button id="back-to-top" class="back-to-top-btn" aria-label="Return to top of page">
+        <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="18 15 12 9 6 15"/></svg>
+    </button>
+
+    <!-- Scripts -->
+    <script src="script.js"></script>
+</body>
+</html>
